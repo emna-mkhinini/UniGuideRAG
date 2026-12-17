@@ -1,0 +1,327 @@
+﻿
+============================================================
+T1 - Explicite
+============================================================
+
+Question : Quelles sont les conditions de passage en deuxième année de licence ?
+
+===== TOP 5 CHUNKS =====
+
+Rang : 1
+Chunk ID : 99
+Source : regime_licence.pdf
+Page : 3
+Score : 0.03252247488101534
+Texte : nationaux annuels de réorientation. Art. 12 - Les étudiants qui ont réussi un cycle de formation universitaire de deux ans après le baccalauréat sont autorisés à s'inscrire en troisième année dans l'une des licences conforme à leurs spécialités, sur la base d'un concours sur dossiers avec la valorisation des unités d'enseignement obtenues et l'achèvement des unités d’enseignement nécessaires pour poursuivre la formation concernée, le cas échéant. Les conditions de participation audit concours sont fixées par arrêté du ministre chargé de l'enseignement supérieur. Art. 13 - Les titulaires du diplôme national de licence dans une spécialité déterminée, peuvent déposer leur inscription pour une deuxième spécialité de la même licence ou une autre licence sur la base d'une demande adressée au
+
+Rang : 2
+Chunk ID : 95
+Source : regime_licence.pdf
+Page : 3
+Score : 0.032266458495966696
+Texte : La formation dans la licence nationale se base sur le principe de la spécialisation progressive à partir de la deuxième ou de la troisième année de la licence et elle comporte des enseignements communs sous forme de tronc commun qui comprend des unités d’enseignement obligatoires et des unités d’enseignement optionnelles permettant le passage d’un parcours à un autre. Les établissements universitaires mettent en place des mécanismes en vue de faciliter la mobilité nationale et internationale des étudiants ainsi que la reconnaissance de leurs acquis conformément aux critères nationaux et internationaux. Il est possible, en accord avec le milieu professionnel, d’affiner la spécialisation au cours du cinquième et sixième semestres en vue de créer des licences co-construites qui préparent à un
+
+Rang : 3
+Chunk ID : 122
+Source : regime_licence.pdf
+Page : 6
+Score : 0.0315136476426799
+Texte : Les unités concernées par l'évaluation basée sur le contrôle continu ne sont pas soumises à la session de rattrapage. Art. 27 - Un arrêté du ministre chargé de l'enseignement supérieur fixe les règles et les procédures d'évaluation des activités pratiques. Chapitre II Mode de passage et obtention du diplôme national de licence Art. 28 - Le passage est annuel. L’étudiant passe d’une année à une autre : - Par l’obtention d’une note supérieure ou égale à 10/20 dans toutes les unités d’enseignement de l’année universitaire concernée. - Par l’obtention d’une moyenne annuelle supérieure ou égale à 10/20 par compensation entre toutes les unités. L’unité validée par compensation demeure liée au parcours que l’étudiant suit et ne peut pas être transférée à d’autres parcours. - Par le système de
+
+Rang : 4
+Chunk ID : 100
+Source : regime_licence.pdf
+Page : 3
+Score : 0.03007688828584351
+Texte : peuvent déposer leur inscription pour une deuxième spécialité de la même licence ou une autre licence sur la base d'une demande adressée au président de l'université concernée ou au directeur général des études technologiques. Les dossiers sont évalués par une commission pédagogique spécialisée qui émet des recommandations sur la possibilité d'inscription et valorise les prérequis obtenus, et ce dans la limite de la disponibilité de l’encadrement. Les mêmes procédures s'appliquent aux candidats à l'inscription dans l'un des diplômes nationaux de licence ayant obtenu un diplôme national dont la durée de formation est d’au moins trois ans. Chapitre III Principes pédagogiques relatifs aux offres de formation Art. 14 - Les offres de formation comprennent obligatoirement : - les domaines de
+
+Rang : 5
+Chunk ID : 127
+Source : regime_licence.pdf
+Page : 7
+Score : 0.03007688828584351
+Texte : décret Présidentiel s'appliquent aux étudiants inscrits aux diplômes nationaux de licence fondamentale et appliquée du système « LMD » jusqu’à la fin de leurs études et dans tous les cas, jusqu’à la fin de l’année universitaire 2022-2023. Journal Officiel de la Républiqu Sont abrogées progressivement, toutes les dispositions antérieures et contraires au présent décret Présidentiel et notamment le décret n°2008-3123 du 22 septembre 2008, fixant le cadre général du régime des études et les conditions d’obtention du diplôme national de licence dans les différents domaines de formation, mentions, parcours et spécialités du système « LMD ». Art. 34 - Les dispositions du présent décret Présidentiel entrent en vigueur à partir de l’année universitaire 2019-2020 pour les étudiants inscrits en
+
+===== CONTEXTE ENRICHI =====
+Chunk : 94 | Source : regime_licence.pdf | Page : 2
+Chunk : 95 | Source : regime_licence.pdf | Page : 3
+Chunk : 96 | Source : regime_licence.pdf | Page : 3
+Chunk : 98 | Source : regime_licence.pdf | Page : 3
+Chunk : 99 | Source : regime_licence.pdf | Page : 3
+Chunk : 100 | Source : regime_licence.pdf | Page : 3
+Chunk : 101 | Source : regime_licence.pdf | Page : 3
+Chunk : 121 | Source : regime_licence.pdf | Page : 6
+Chunk : 122 | Source : regime_licence.pdf | Page : 6
+Chunk : 123 | Source : regime_licence.pdf | Page : 6
+Chunk : 126 | Source : regime_licence.pdf | Page : 7
+Chunk : 127 | Source : regime_licence.pdf | Page : 7
+Chunk : 128 | Source : regime_licence.pdf | Page : 7
+
+===== REPONSE GENEREE =====
+Les conditions de passage en deuxième année de licence sont précisées à l’article 28 du régime de la licence :
+
+1. **Obtention d’une note ≥ 10/20 dans toutes les unités d’enseignement de l’année universitaire concernée** ;  
+2. **Obtention d’une moyenne annuelle ≥ 10/20 par compensation entre toutes les unités** ;  
+3. **Système de crédit** : de la première à la deuxième année, l’étudiant doit obtenir **75 % des crédits de la première année, soit au minimum 45 crédits**.
+
+*Source : Regime_licence.pdf, page 6 (Art. 28).*
+
+============================================================
+T2 - Explicite
+============================================================
+
+Question : Quels sont les pourcentages des devoirs surveillés et des autres épreuves dans le régime exclusivement basé sur le contrôle continu ?
+
+===== TOP 5 CHUNKS =====
+
+Rang : 1
+Chunk ID : 12
+Source : evaluation_passage.pdf
+Page : 2
+Score : 0.03252247488101534
+Texte : contrôle continu concerne un nombre d’unités d’enseignement et comprend les différentes formes d’examens fixées par les structures pédagogiques des établissements universitaires, devoirs surveillés, travaux pratiques, exercices, épreuves orales et exposés…. Le régime de contrôle continu comporte les taux suivants : - 80 % pour les épreuves présentielles ou tout ce qui les substitue. - 20 % pour les autres modalités (exercices, travaux pratiques, exposés…). Les unités d’enseignement soumises au régime de contrôle continu sont exceptées de la session de rattrapage. ue Tunisienne — 11 juillet 2023
+
+Rang : 2
+Chunk ID : 117
+Source : regime_licence.pdf
+Page : 6
+Score : 0.03200204813108039
+Texte : Une autre forme d'évaluation peut être établie par arrêté du ministre chargé de l'enseignement supérieur, le cas échéant. Le système d’évaluation dans les instituts supérieurs des études technologiques est basé sur le régime de contrôle continu et le régime d'activités pratiques. Art. 25 - Le régime mixte d’évaluation comporte les proportions suivantes : - 70% pour les examens finaux, - 30% pour le contrôle continu. Le contrôle continu comprend diverses formes d’épreuves déterminées par les structures pédagogiques des établissements universitaires, des devoirs surveillés, des travaux pratiques, des épreuves orales, des exposés…. Les proportions entre les diverses formes d'épreuves sont fixées par arrêté du ministre chargé de l'enseignement supérieur. Chaque semestre est sanctionné par des
+
+Rang : 3
+Chunk ID : 121
+Source : regime_licence.pdf
+Page : 6
+Score : 0.03177805800756621
+Texte : - Dans chaque semestre, le régime d'évaluation basé exclusivement sur le contrôle continu comprend les unités d’enseignement qui répondent par leur nature à cette modalité d’évaluation et qui sont fixés dans les régimes des études et des examens. Les épreuves de contrôle continu comprennent des modes divers d’évaluation : les devoirs surveillés, les travaux pratiques, les exposés, les épreuves orales... Les structures pédagogiques compétentes au niveau de chaque établissement universitaire fixent les modes des épreuves de contrôle continu conformément aux taux suivants : - 80 % pour les devoirs surveillés. - 20 % pour les autres modes d’épreuves. Les unités concernées par l'évaluation basée sur le contrôle continu ne sont pas soumises à la session de rattrapage. Art. 27 - Un arrêté du
+
+Rang : 4
+Chunk ID : 11
+Source : evaluation_passage.pdf
+Page : 2
+Score : 0.03149801587301587
+Texte : d’enseignement concernée et l’attribution des notes par le corps enseignant conformément au rendement de l’étudiant selon les régimes d’évaluation suivants : 1- Le régime mixte d’évaluation combine le contrôle continu et les examens finals semestriels avec une session unique de rattrapage. Il est basé sur les taux suivants : -70% pour la session des examens finals, -30% pour le contrôle continu répartis comme suit : * 20% pour les épreuves présentielles y compris les travaux pratiques le cas échéant, * 10 % pour les autres modalités d’épreuves (exercices, épreuves orales, exposés…). 2- Le régime d’évaluation qui se base uniquement sur le contrôle continu concerne un nombre d’unités d’enseignement et comprend les différentes formes d’examens fixées par les structures pédagogiques des
+
+Rang : 5
+Chunk ID : 116
+Source : regime_licence.pdf
+Page : 5
+Score : 0.031009615384615385
+Texte : modalités suivantes, conformément aux spécificités des domaines de formation, des mentions, des parcours et de la nature des unités et des éléments constitutifs : - un régime mixte regroupant le contrôle continu et les examens semestriels finaux avec une seule session de rattrapage, - un régime basé exclusivement sur le contrôle continu. ue Tunisienne — 19 juillet 2022 N° 80
+
+===== CONTEXTE ENRICHI =====
+Chunk : 10 | Source : evaluation_passage.pdf | Page : 2
+Chunk : 11 | Source : evaluation_passage.pdf | Page : 2
+Chunk : 12 | Source : evaluation_passage.pdf | Page : 2
+Chunk : 13 | Source : evaluation_passage.pdf | Page : 3
+Chunk : 115 | Source : regime_licence.pdf | Page : 5
+Chunk : 116 | Source : regime_licence.pdf | Page : 5
+Chunk : 117 | Source : regime_licence.pdf | Page : 6
+Chunk : 118 | Source : regime_licence.pdf | Page : 6
+Chunk : 120 | Source : regime_licence.pdf | Page : 6
+Chunk : 121 | Source : regime_licence.pdf | Page : 6
+Chunk : 122 | Source : regime_licence.pdf | Page : 6
+
+===== REPONSE GENEREE =====
+Dans le régime exclusivement basé sur le contrôle continu, les pourcentages sont les suivants :  
+- **80 %** pour les devoirs surveillés,  
+- **20 %** pour les autres épreuves (travaux pratiques, exposés, épreuves orales, etc.).  
+
+*Référence : regime_licence.pdf, page 6.*
+
+============================================================
+T3 - Multi-passages
+============================================================
+
+Question : Quelles sont les formes de formation en licence et quelles sont les conditions de passage en deuxième année ?
+
+===== TOP 5 CHUNKS =====
+
+Rang : 1
+Chunk ID : 99
+Source : regime_licence.pdf
+Page : 3
+Score : 0.03278688524590164
+Texte : nationaux annuels de réorientation. Art. 12 - Les étudiants qui ont réussi un cycle de formation universitaire de deux ans après le baccalauréat sont autorisés à s'inscrire en troisième année dans l'une des licences conforme à leurs spécialités, sur la base d'un concours sur dossiers avec la valorisation des unités d'enseignement obtenues et l'achèvement des unités d’enseignement nécessaires pour poursuivre la formation concernée, le cas échéant. Les conditions de participation audit concours sont fixées par arrêté du ministre chargé de l'enseignement supérieur. Art. 13 - Les titulaires du diplôme national de licence dans une spécialité déterminée, peuvent déposer leur inscription pour une deuxième spécialité de la même licence ou une autre licence sur la base d'une demande adressée au
+
+Rang : 2
+Chunk ID : 95
+Source : regime_licence.pdf
+Page : 3
+Score : 0.03225806451612903
+Texte : La formation dans la licence nationale se base sur le principe de la spécialisation progressive à partir de la deuxième ou de la troisième année de la licence et elle comporte des enseignements communs sous forme de tronc commun qui comprend des unités d’enseignement obligatoires et des unités d’enseignement optionnelles permettant le passage d’un parcours à un autre. Les établissements universitaires mettent en place des mécanismes en vue de faciliter la mobilité nationale et internationale des étudiants ainsi que la reconnaissance de leurs acquis conformément aux critères nationaux et internationaux. Il est possible, en accord avec le milieu professionnel, d’affiner la spécialisation au cours du cinquième et sixième semestres en vue de créer des licences co-construites qui préparent à un
+
+Rang : 3
+Chunk ID : 94
+Source : regime_licence.pdf
+Page : 2
+Score : 0.03125
+Texte : (14) semaines d'études et un nombre d’unités d’enseignement qui ne dépasse pas six (6) unités représentant trente (30) crédits. Art. 5 - Le diplôme national de licence est créé dans le cadre d’une formation initiale ou formation continue qui revête les formes suivantes : - formation présentielle, - formation à distance, - formation hybride qui inclut la formation présentielle et la formation à distance. Le pourcentage d’heures de formation à distance des licences nationales est fixé par arrêté du ministre chargé de l'enseignement supérieur. Art. 6 - La licence nationale cible un vaste champ de métiers dans différents secteurs. ue Tunisienne — 19 juillet 2022
+
+Rang : 4
+Chunk ID : 122
+Source : regime_licence.pdf
+Page : 6
+Score : 0.03057889822595705
+Texte : Les unités concernées par l'évaluation basée sur le contrôle continu ne sont pas soumises à la session de rattrapage. Art. 27 - Un arrêté du ministre chargé de l'enseignement supérieur fixe les règles et les procédures d'évaluation des activités pratiques. Chapitre II Mode de passage et obtention du diplôme national de licence Art. 28 - Le passage est annuel. L’étudiant passe d’une année à une autre : - Par l’obtention d’une note supérieure ou égale à 10/20 dans toutes les unités d’enseignement de l’année universitaire concernée. - Par l’obtention d’une moyenne annuelle supérieure ou égale à 10/20 par compensation entre toutes les unités. L’unité validée par compensation demeure liée au parcours que l’étudiant suit et ne peut pas être transférée à d’autres parcours. - Par le système de
+
+Rang : 5
+Chunk ID : 100
+Source : regime_licence.pdf
+Page : 3
+Score : 0.029857397504456328
+Texte : peuvent déposer leur inscription pour une deuxième spécialité de la même licence ou une autre licence sur la base d'une demande adressée au président de l'université concernée ou au directeur général des études technologiques. Les dossiers sont évalués par une commission pédagogique spécialisée qui émet des recommandations sur la possibilité d'inscription et valorise les prérequis obtenus, et ce dans la limite de la disponibilité de l’encadrement. Les mêmes procédures s'appliquent aux candidats à l'inscription dans l'un des diplômes nationaux de licence ayant obtenu un diplôme national dont la durée de formation est d’au moins trois ans. Chapitre III Principes pédagogiques relatifs aux offres de formation Art. 14 - Les offres de formation comprennent obligatoirement : - les domaines de
+
+===== CONTEXTE ENRICHI =====
+Chunk : 93 | Source : regime_licence.pdf | Page : 2
+Chunk : 94 | Source : regime_licence.pdf | Page : 2
+Chunk : 95 | Source : regime_licence.pdf | Page : 3
+Chunk : 96 | Source : regime_licence.pdf | Page : 3
+Chunk : 98 | Source : regime_licence.pdf | Page : 3
+Chunk : 99 | Source : regime_licence.pdf | Page : 3
+Chunk : 100 | Source : regime_licence.pdf | Page : 3
+Chunk : 101 | Source : regime_licence.pdf | Page : 3
+Chunk : 121 | Source : regime_licence.pdf | Page : 6
+Chunk : 122 | Source : regime_licence.pdf | Page : 6
+Chunk : 123 | Source : regime_licence.pdf | Page : 6
+
+===== REPONSE GENEREE =====
+**Formes de formation en licence**  
+- Formation présentielle  
+- Formation à distance  
+- Formation hybride (qui combine formation présentielle et formation à distance)  
+
+(Source : *regime_licence.pdf*, page 2)
+
+**Conditions de passage en deuxième année**  
+Le passage d’une année à l’autre est annuel et se fait selon l’une des modalités suivantes :  
+
+1. **Note globale** : l’étudiant doit obtenir une note supérieure ou égale à 10/20 dans **toutes** les unités d’enseignement de l’année universitaire concernée.  
+2. **Moyenne annuelle** : l’étudiant peut passer par compensation s’il obtient une moyenne annuelle supérieure ou égale à 10/20. L’unité validée par compensation reste liée au parcours suivi et ne peut pas être transférée à un autre parcours.  
+3. **Système de crédits** : de la première à la deuxième année, l’étudiant doit obtenir **au moins 75 % des crédits de la première année**, soit 45 crédits au minimum.  
+
+(Source : *regime_licence.pdf*, page 6)
+
+============================================================
+T4 - Reformulation
+============================================================
+
+Question : Est-ce que je peux passer en deuxième année de licence avec seulement 45 crédits ?
+
+===== TOP 5 CHUNKS =====
+
+Rang : 1
+Chunk ID : 99
+Source : regime_licence.pdf
+Page : 3
+Score : 0.032018442622950824
+Texte : nationaux annuels de réorientation. Art. 12 - Les étudiants qui ont réussi un cycle de formation universitaire de deux ans après le baccalauréat sont autorisés à s'inscrire en troisième année dans l'une des licences conforme à leurs spécialités, sur la base d'un concours sur dossiers avec la valorisation des unités d'enseignement obtenues et l'achèvement des unités d’enseignement nécessaires pour poursuivre la formation concernée, le cas échéant. Les conditions de participation audit concours sont fixées par arrêté du ministre chargé de l'enseignement supérieur. Art. 13 - Les titulaires du diplôme national de licence dans une spécialité déterminée, peuvent déposer leur inscription pour une deuxième spécialité de la même licence ou une autre licence sur la base d'une demande adressée au
+
+Rang : 2
+Chunk ID : 123
+Source : regime_licence.pdf
+Page : 6
+Score : 0.032018442622950824
+Texte : L’unité validée par compensation demeure liée au parcours que l’étudiant suit et ne peut pas être transférée à d’autres parcours. - Par le système de crédit : *De la première année à la deuxième année s’il obtient 75% des crédits de la première année c’est-à- dire 45 crédits au moins. ue Tunisienne — 19 juillet 2022
+
+Rang : 3
+Chunk ID : 124
+Source : regime_licence.pdf
+Page : 7
+Score : 0.031054405392392875
+Texte : *De la deuxième année à la troisième année s’il obtient définitivement 75% des crédits de la deuxième année à condition de l’obtention des crédits de la première année en instance. Les notes des unités objets de crédits sont comptabilisées dans le cadre de l’année concernée et l’étudiant garde à cet effet toutes les notes validées auparavant. Les établissements universitaires prennent les mesures nécessaires pour permettre aux étudiants de suivre les unités d’enseignement objets de crédits et pour passer les examens s’y rapportant. Art. 29 - Il est créé au sein de chaque établissement universitaire un jury d’examens présidé par le doyen ou le directeur de l'établissement, chargé de veiller au bon déroulement des examens, aux délibérations et à la proclamation des résultats. Le doyen ou le
+
+Rang : 4
+Chunk ID : 95
+Source : regime_licence.pdf
+Page : 3
+Score : 0.02967032967032967
+Texte : La formation dans la licence nationale se base sur le principe de la spécialisation progressive à partir de la deuxième ou de la troisième année de la licence et elle comporte des enseignements communs sous forme de tronc commun qui comprend des unités d’enseignement obligatoires et des unités d’enseignement optionnelles permettant le passage d’un parcours à un autre. Les établissements universitaires mettent en place des mécanismes en vue de faciliter la mobilité nationale et internationale des étudiants ainsi que la reconnaissance de leurs acquis conformément aux critères nationaux et internationaux. Il est possible, en accord avec le milieu professionnel, d’affiner la spécialisation au cours du cinquième et sixième semestres en vue de créer des licences co-construites qui préparent à un
+
+Rang : 5
+Chunk ID : 93
+Source : regime_licence.pdf
+Page : 2
+Score : 0.029437229437229435
+Texte : professionnelle, - faciliter le réajustement des parcours pendant l'étude, - assurer un degré élevé de visibilité des diplômes pour toutes les parties concernées par l’enseignement supérieur. TITRE II Le cadre général du diplôme national de licence Chapitre premier Les fondements du diplôme national de licence Art. 3 - Les offres de formation universitaire au niveau de la licence sont organisées sous forme de diplôme national de licence. Art. 4 - Les études en vue de l’obtention du diplôme national de licence durent trois ans après le baccalauréat et comprennent 180 crédits répartis sur six semestres. Le semestre comprend au moins quatorze (14) semaines d'études et un nombre d’unités d’enseignement qui ne dépasse pas six (6) unités représentant trente (30) crédits. Art. 5 - Le diplôme
+
+===== CONTEXTE ENRICHI =====
+Chunk : 92 | Source : regime_licence.pdf | Page : 2
+Chunk : 93 | Source : regime_licence.pdf | Page : 2
+Chunk : 94 | Source : regime_licence.pdf | Page : 2
+Chunk : 95 | Source : regime_licence.pdf | Page : 3
+Chunk : 96 | Source : regime_licence.pdf | Page : 3
+Chunk : 98 | Source : regime_licence.pdf | Page : 3
+Chunk : 99 | Source : regime_licence.pdf | Page : 3
+Chunk : 100 | Source : regime_licence.pdf | Page : 3
+Chunk : 122 | Source : regime_licence.pdf | Page : 6
+Chunk : 123 | Source : regime_licence.pdf | Page : 6
+Chunk : 124 | Source : regime_licence.pdf | Page : 7
+Chunk : 125 | Source : regime_licence.pdf | Page : 7
+
+===== REPONSE GENEREE =====
+Erreur de generation : Connection error.
+
+============================================================
+T5 - Absente
+============================================================
+
+Question : Quel est le mot de passe du réseau Wi-Fi de la bibliothèque universitaire de Sousse ?
+
+===== TOP 5 CHUNKS =====
+
+Rang : 1
+Chunk ID : 98
+Source : regime_licence.pdf
+Page : 3
+Score : 0.032266458495966696
+Texte : organisation de la vie universitaire. Art. 10 - L’inscription pédagogique est annuelle pour les unités obligatoires. Elle est semestrielle pour les unités optionnelles. Journal Officiel de la Républiqu L’inscription pédagogique pour les unités optionnelles se fait dans un délai fixé par l’établissement universitaire. Art. 11 - L'étudiant peut changer d'orientation en participant aux concours ouverts à cet effet par les établissements d'enseignement supérieur et de recherche au sein d'une université, entre universités, aux concours ouverts par le réseau des instituts supérieurs des études technologiques ou en participant aux concours nationaux annuels de réorientation. Art. 12 - Les étudiants qui ont réussi un cycle de formation universitaire de deux ans après le baccalauréat sont
+
+Rang : 2
+Chunk ID : 47
+Source : loi_enseignement.pdf
+Page : 3
+Score : 0.029877369007803793
+Texte : relatives au fonctionnement administratif et financier au secrétaire général de l’université, suivant les mêmes formules et par les mêmes modalités. Art. 20 - Chaque université comporte un conseil dénommé conseil de l’université dont la composition et les modalités de fonctionnement sont fixées par décret. Journal Officiel de la Républiq Art. 21 - Le conseil de l’université examine les questions suivantes : - définition des programmes de l’université dans les domaines scientifiques et pédagogiques et les domaines de formation, de recherche et de coopération inter- universitaires, et ce, dans le cadre des priorités nationales, - organisation de la vie universitaire et mise en place des méthodes appropriées pour l’amélioration du rendement scientifique et pédagogique des établissements qui
+
+Rang : 3
+Chunk ID : 45
+Source : loi_enseignement.pdf
+Page : 3
+Score : 0.01639344262295082
+Texte : personnel enseignant et de recherche par délégation du ministre chargé de l’enseignement supérieur. Cette délégation ne peut, toutefois, englober les sanctions de deuxième degré. Le président de l’université représente l’université à l’égard des tiers et devant la justice. Il conclut en son nom les conventions et les contrats conformément à la législation et la réglementation en vigueur. Il soumet à l’autorité de tutelle une copie desdits conventions et contrats pour approbation, et une copie des conventions visées par l’article 7 de la présente loi pour notification. Art. 19 - Le président de l’université est assisté, en cas de besoin, d’un seul vice-président et, le cas échéant, de deux vice-présidents nommés par décret pour une période de quatre ans, et ce, selon des conditions fixées
+
+Rang : 4
+Chunk ID : 105
+Source : regime_licence.pdf
+Page : 4
+Score : 0.016129032258064516
+Texte : transversales et unités d’enseignement d'activités pratiques. Elles sont réparties comme suit : * Les unités d’enseignement fondamentales : sont liées à la spécialité. * Les unités d’enseignement transversales : sont assurées sous forme de formation complémentaire pour le développement des compétences linguistiques, les compétences digitales, les compétences entrepreneuriales et les soft-skills. N° 80 Journal Officiel de la Républiqu * Les unités d’enseignement d'activités pratiques : sont assurées sous forme de stages ou de formation par alternance, sous forme d’étude de cas, simulation de cas, projet tutoré, un plan d’affaire pour la création d’entreprise, mini projet ou ateliers. - Les unités d’enseignement optionnelles : Elles visent à concrétiser les spécificités des établissements
+
+Rang : 5
+Chunk ID : 122
+Source : regime_licence.pdf
+Page : 6
+Score : 0.016129032258064516
+Texte : Les unités concernées par l'évaluation basée sur le contrôle continu ne sont pas soumises à la session de rattrapage. Art. 27 - Un arrêté du ministre chargé de l'enseignement supérieur fixe les règles et les procédures d'évaluation des activités pratiques. Chapitre II Mode de passage et obtention du diplôme national de licence Art. 28 - Le passage est annuel. L’étudiant passe d’une année à une autre : - Par l’obtention d’une note supérieure ou égale à 10/20 dans toutes les unités d’enseignement de l’année universitaire concernée. - Par l’obtention d’une moyenne annuelle supérieure ou égale à 10/20 par compensation entre toutes les unités. L’unité validée par compensation demeure liée au parcours que l’étudiant suit et ne peut pas être transférée à d’autres parcours. - Par le système de
+
+===== CONTEXTE ENRICHI =====
+Chunk : 44 | Source : loi_enseignement.pdf | Page : 3
+Chunk : 45 | Source : loi_enseignement.pdf | Page : 3
+Chunk : 46 | Source : loi_enseignement.pdf | Page : 3
+Chunk : 47 | Source : loi_enseignement.pdf | Page : 3
+Chunk : 48 | Source : loi_enseignement.pdf | Page : 3
+Chunk : 97 | Source : regime_licence.pdf | Page : 3
+Chunk : 98 | Source : regime_licence.pdf | Page : 3
+Chunk : 99 | Source : regime_licence.pdf | Page : 3
+Chunk : 104 | Source : regime_licence.pdf | Page : 4
+Chunk : 105 | Source : regime_licence.pdf | Page : 4
+Chunk : 106 | Source : regime_licence.pdf | Page : 4
+Chunk : 121 | Source : regime_licence.pdf | Page : 6
+Chunk : 122 | Source : regime_licence.pdf | Page : 6
+Chunk : 123 | Source : regime_licence.pdf | Page : 6
+
+===== REPONSE GENEREE =====
+Les documents disponibles ne contiennent pas suffisamment d'informations pour répondre à cette question.
+
+===== FIN DES TESTS =====

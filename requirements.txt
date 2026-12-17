@@ -1,0 +1,9 @@
+pymupdf
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+rank-bm25
+streamlit
+groq
+python-dotenv
+numpy
