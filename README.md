@@ -199,11 +199,7 @@ un modèle de reranking et à améliorer le prétraitement.
 
 ## 14. Réalisé par
 
-- Nom et prénom du premier étudiant
-- Nom et prénom du deuxième étudiant
+ines hmila 
+emna mkhinini 
 
-École Polytechnique de Sousse
 
-Cycle ingénieur - Data Science
-
-Année universitaire : 2026-2027
