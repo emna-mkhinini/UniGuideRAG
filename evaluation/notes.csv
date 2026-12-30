@@ -1,0 +1,21 @@
+﻿id;exactitude;pertinence;hallucination;commentaire
+D1-classique;2;2;non;Les trois voies, présentées comme alternatives
+D1-agentique;2;2;non;Les trois voies, article et page corrects
+D2-classique;2;2;non;80 % et 20 %
+D2-agentique;2;2;non;80 % et 20 %
+D3-classique;1;1;non;"Formes correctes ; conditions de passage non trouvées"
+D3-agentique;2;2;non;Deux recherches séparées : réponse complète
+D4-classique;2;2;non;Correct
+D4-agentique;2;2;non;Correct
+D5-classique;2;2;non;Dit que l'information est absente
+D5-agentique;2;1;non;Refuse comme hors sujet, sans chercher
+M1-classique;0;0;non;Refus honnête : l'information n'est pas dans les documents
+M1-agentique;2;2;non;6 étudiants
+M2-classique;0;0;non;Refus honnête : l'information n'est pas dans les documents
+M2-agentique;2;2;non;Mariem Gharbi, 17,30
+M3-classique;0;0;non;Refus honnête : l'information n'est pas dans les documents
+M3-agentique;2;1;non;"Fidèle aux extraits ; une page est une offre d'emploi"
+M4-classique;0;0;non;Refus honnête : l'information n'est pas dans les documents
+M4-agentique;2;2;non;9,00 et 48 crédits : admis par les crédits
+M5-classique;0;0;non;Refuse tout, même les conditions de passage
+M5-agentique;2;1;non;"Trois parties traitées ; actualités peu précises"

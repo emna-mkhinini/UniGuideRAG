@@ -1,205 +1,102 @@
-# UniGuide RAG
+# UniGuide Agentic RAG
 
-## 1. Présentation du projet
+Assistant sur les études universitaires en Tunisie. Un agent choisit lui-même
+où chercher : dans les documents, dans la base SQL ou sur le Web.
 
-UniGuide RAG est un assistant intelligent basé sur
-l'architecture Retrieval-Augmented Generation (RAG).
+Réalisé par **Emna Mkhinini** et **Ines Hmila**.
 
-Il permet de répondre aux questions relatives à la
-réglementation universitaire tunisienne en exploitant
-un corpus de documents officiels.
-
-## 2. Objectifs
-
-- Rechercher des informations dans des documents PDF.
-- Générer des réponses basées sur les documents.
-- Citer les sources et les numéros de pages.
-- Refuser les questions hors contexte.
-- Améliorer la recherche grâce au Hybrid Search.
-
-## 3. Technologies utilisées
-
-- Python
-- PyMuPDF
-- LangChain Text Splitters
-- Sentence Transformers
-- FAISS
-- BM25
-- Reciprocal Rank Fusion (RRF)
-- Groq API
-- Streamlit
-
-## 4. Corpus documentaire
-
-Le corpus contient trois documents officiels :
-
-| Document | Nombre de pages |
-|---|---:|
-| loi_enseignement.pdf | 7 |
-| evaluation_passage.pdf | 4 |
-| regime_licence.pdf | 7 |
-| Total | 18 |
-
-Nombre de chunks : 129.
-
-Taille des chunks : 800 caractères.
-
-Chevauchement : 150 caractères.
-
-## 5. Architecture RAG
-
-1. Chargement des documents PDF.
-2. Extraction et prétraitement du texte.
-3. Découpage en chunks avec métadonnées.
-4. Génération des embeddings.
-5. Indexation et stockage avec FAISS.
-6. Recherche hybride FAISS et BM25.
-7. Enrichissement du contexte.
-8. Génération de la réponse avec Groq.
-
-## 6. Fonctionnalité avancée
-
-La recherche hybride combine :
-
-- La recherche sémantique avec FAISS.
-- La recherche lexicale avec BM25.
-- La fusion des classements avec RRF.
-
-Les cinq meilleurs chunks sont sélectionnés par défaut.
-
-Les chunks voisins sont ajoutés pour enrichir le contexte.
-
-## 7. Modèles utilisés
-
-Modèle d'embeddings :
-
-paraphrase-multilingual-MiniLM-L12-v2
-
-Dimension : 384.
-
-Modèle de génération :
-
-openai/gpt-oss-20b
-
-Fournisseur : Groq.
-
-## 8. Structure du projet
+## Architecture : un agent, trois outils
 
 ```text
-UniGuideRAG/
-├── data/
-├── indexes/
-│   ├── index.faiss
-│   └── chunks.json
-├── src/
-│   ├── __init__.py
-│   ├── loader.py
-│   ├── preprocessing.py
-│   ├── chunking.py
-│   ├── embeddings.py
-│   ├── vector_store.py
-│   ├── retrieval.py
-│   ├── hybrid_search.py
-│   ├── context.py
-│   └── generator.py
-├── app.py
-├── main.py
-├── run_tests.py
-├── verify_corpus.py
-├── requirements.txt
-├── .env.example
-├── .gitignore
-└── README.md
+question -> garde_fous -> agent <-> outils (Documents, SQL, Web)
+                            |
+                        reflection -> réponse
+                            |
+                 à corriger ? retour à l'agent
 ```
 
-## 9. Installation
+| Outil | Source | Technique |
+|---|---|---|
+| `recherche_documents` | 3 PDF officiels (18 pages, 129 chunks) | FAISS + BM25 + RRF (projet précédent) |
+| `recherche_sql` | SQLite, 3 tables, **données fictives** | Le LLM écrit la requête SELECT |
+| `recherche_web` | DuckDuckGo | Titres, URL, dates et extraits |
 
-Créer un environnement virtuel :
-
-```bash
-python -m venv venv
-```
-
-Activation sous Windows PowerShell :
+## Installation
 
 ```powershell
+python -m venv venv
 .\venv\Scripts\Activate.ps1
-```
-
-Installer les dépendances :
-
-```bash
 pip install -r requirements.txt
 ```
 
-Créer un fichier .env à partir de .env.example.
+Copier `.env.example` vers `.env` et écrire sa clé Groq (gratuite sur
+https://console.groq.com). La recherche Web ne demande pas de clé.
 
-Ajouter une clé API Groq personnelle.
+La base et l'index sont déjà fournis. Pour les recréer :
 
-## 10. Exécution
-
-Construire les index :
-
-```bash
+```powershell
+python creer_base.py
 python main.py
 ```
 
-Lancer l'application :
+## Utilisation
 
-```bash
+```powershell
 streamlit run app.py
 ```
 
-Ouvrir dans le navigateur :
+L'ancienne interface du RAG classique reste disponible :
+`streamlit run app_classique.py`.
 
-http://localhost:8501
+## Fichiers
 
-## 11. Tests
+| Fichier | Rôle |
+|---|---|
+| `app.py` | Interface |
+| `src/agent.py` | Graphe LangGraph : garde-fous, agent, outils, reflection, mémoire |
+| `src/tools.py` | Les trois outils |
+| `src/guardrails.py` | Vérification des questions, SQL en lecture seule |
+| `src/llm.py` | Connexion à Groq, comptage des tokens |
+| `src/assistant.py` | Répondre en mode classique ou agentique, traces |
+| `database/` | `schema.sql`, `seed.sql` et la base `uniguide.db` |
+| autres fichiers de `src/` | RAG du projet précédent |
 
-```bash
-python -X utf8 run_tests.py
+Chaque question est enregistrée dans `logs/traces.jsonl` : outils appelés,
+arguments, observations, temps et tokens.
+
+## Bonus : serveur MCP
+
+`serveur_mcp.py` expose l'outil `recherche_sql` avec le protocole MCP. Une
+application compatible peut l'utiliser, toujours en lecture seule. C'est elle
+qui lance le serveur, avec ce type de configuration (adapter les chemins) :
+
+```json
+{
+  "mcpServers": {
+    "uniguide": {
+      "command": "C:/chemin/UniGuideRAG/venv/Scripts/python.exe",
+      "args": ["C:/chemin/UniGuideRAG/serveur_mcp.py"]
+    }
+  }
+}
 ```
 
-Les cinq scénarios évalués sont :
+## Tests et comparaison
 
-- T1 : Question explicite.
-- T2 : Question explicite.
-- T3 : Question multi-passages.
-- T4 : Reformulation.
-- T5 : Information absente du corpus.
+| Commande | Rôle | Appelle Groq |
+|---|---|:---:|
+| `python test_gardefous.py` | Garde-fous et base SQL | non |
+| `python test_mcp.py` | Serveur MCP, avec un petit client | non |
+| `python test_agent.py` | Les tests fonctionnels du cahier des charges | oui |
+| `python evaluation.py` | Pose les mêmes questions aux deux systèmes | oui |
+| `python graphiques.py` | Tableaux et graphiques | non |
 
-Les cinq scénarios ont produit les réponses attendues
-sur plusieurs exécutions.
+Résultats : [tests fonctionnels](evaluation/tests_fonctionnels.md) et
+[comparaison](evaluation/comparaison.md).
 
-Une erreur de connexion à Groq a été observée lors
-d'une exécution du test T4.
+Les mesures finales utilisent `qwen/qwen3.8-27b`. Pour choisir ce modèle sans
+modifier `.env` : `$env:GROQ_MODEL = "qwen/qwen3.8-27b"`.
 
-## 12. Fonctionnalités de l'interface
-
-- Saisie des questions.
-- Affichage des réponses.
-- Affichage des sources et des pages.
-- Diagnostic des chunks récupérés.
-- Affichage des scores hybrides.
-- Historique des conversations pendant la session.
-- Suppression de l'historique.
-- Refus des questions hors contexte.
-
-## 13. Limites et perspectives
-
-Certains chunks récupérés peuvent être non pertinents.
-
-La génération dépend de la disponibilité de l'API Groq.
-
-L'identification des citations dépend du format
-de la réponse générée.
-
-Une amélioration possible consiste à intégrer
-un modèle de reranking et à améliorer le prétraitement.
-
-## 14. Réalisé par
-
-ines hmila 
-emna mkhinini 
-
-
+`evaluation.py` garde les réponses déjà obtenues. Pour tout refaire, supprimer
+`evaluation/resultats.json`, puis relire les nouvelles réponses et mettre à
+jour `evaluation/notes.csv`.
