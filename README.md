@@ -75,12 +75,3 @@ qui lance le serveur, avec ce type de configuration (adapter les chemins) :
 | `python evaluation.py` | Pose les mêmes questions aux deux systèmes | oui |
 | `python graphiques.py` | Tableaux et graphiques | non |
 
-Résultats : [tests fonctionnels](evaluation/tests_fonctionnels.md) et
-[comparaison](evaluation/comparaison.md).
-
-Les mesures finales utilisent `qwen/qwen3.8-27b`. Pour choisir ce modèle sans
-modifier `.env` : `$env:GROQ_MODEL = "qwen/qwen3.8-27b"`.
-
-`evaluation.py` garde les réponses déjà obtenues. Pour tout refaire, supprimer
-`evaluation/resultats.json`, puis relire les nouvelles réponses et mettre à
-jour `evaluation/notes.csv`.
