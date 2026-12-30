@@ -48,22 +48,6 @@ streamlit run app.py
 L'ancienne interface du RAG classique reste disponible :
 `streamlit run app_classique.py`.
 
-## Fichiers
-
-| Fichier | Rôle |
-|---|---|
-| `app.py` | Interface |
-| `src/agent.py` | Graphe LangGraph : garde-fous, agent, outils, reflection, mémoire |
-| `src/tools.py` | Les trois outils |
-| `src/guardrails.py` | Vérification des questions, SQL en lecture seule |
-| `src/llm.py` | Connexion à Groq, comptage des tokens |
-| `src/assistant.py` | Répondre en mode classique ou agentique, traces |
-| `database/` | `schema.sql`, `seed.sql` et la base `uniguide.db` |
-| autres fichiers de `src/` | RAG du projet précédent |
-
-Chaque question est enregistrée dans `logs/traces.jsonl` : outils appelés,
-arguments, observations, temps et tokens.
-
 ## Bonus : serveur MCP
 
 `serveur_mcp.py` expose l'outil `recherche_sql` avec le protocole MCP. Une
