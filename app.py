@@ -45,10 +45,10 @@ def afficher_details(resultat):
 with st.sidebar:
     st.title("🎓 UniGuide")
     mode = st.radio("Mode", ["Agentic RAG", "RAG classique"])
-    st.markdown("**Sources :**\n- 📄 Documents (PDF)\n- 🗄️ SQL (données fictives)\n- 🌐 Web")
+    st.markdown("**Sources :**\n- Documents (PDF)\n- SQL (données fictives)\n-  Web")
     st.caption(f"Modèle : {MODELE}")
 
-    if st.button("➕ Nouvelle conversation"):
+    if st.button("Nouvelle conversation"):
         del st.session_state.messages
         st.rerun()
 
