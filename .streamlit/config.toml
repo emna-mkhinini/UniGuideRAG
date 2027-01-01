@@ -1,0 +1,10 @@
+# Couleurs de l'interface
+[theme]
+base = "light"
+primaryColor = "#1D4ED8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF4FF"
+textColor = "#1E293B"
+borderColor = "#CBD5E1"
+metricValueFontSize = "1.4rem"
+paddingTop = "1.5rem"
